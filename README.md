@@ -1,5 +1,8 @@
 # judge-haskell
 
+> [!WARNING]
+> This judge was removed from Dodona on 2026-12-17 and is no longer maintained. Use [TESTed](https://github.com/dodona-edu/universal-judge) for Haskell exercises instead: see the [guide to creating exercises](https://docs.dodona.be/en/guides/exercises/) and the [Haskell examples](https://github.com/dodona-edu/example-exercises/tree/master/tested/haskell).
+
 ## Testing
 
 `tests/exercises/` holds small exercises, each with student submissions and the
